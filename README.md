@@ -36,4 +36,6 @@ The method is described and the comparison protocol is in draft. No results from
 
 ## Contact
 
+Released under the MIT License. See LICENSE.
+
 Joe Proveaux, Duluth, Minnesota. Contact through https://acxmethod.com

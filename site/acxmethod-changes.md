@@ -6,7 +6,7 @@ Replace each section body with the text below. Section numbers and headings stay
 
 Contact goes through the form on the site only. Remove every mailto link and every published email address, including any joe@cyguin.com. The form's receiving address is set on the server and does not appear on the page.
 
-The repository is https://github.com/joeproit/acx-method. Link it in the footer and in the Evidence section once it is public. Do not link it while it is private.
+The repository is https://github.com/joeproit/acx-method, MIT licensed. Link it in the footer and in the Evidence section once it is public. Do not link it while it is private.
 
 No page on the site links to cyguin.com. The example repositories at github.com/cyguin stay linked as evidence, with their publisher stated once in section 04.
 
@@ -60,7 +60,7 @@ pscmspatterns. Seven specimens against the .NET managed CMS verifier. Two RFC 56
 
 pscryptopatterns. 27 PowerShell cryptography and class reference implementations, 581 Pester tests reported.
 
-pscertpatterns. PowerShell certificate classes, 254 Pester tests reported. The class count on the live site is 17 and earlier notes say 14. Check the repository and use its number.
+pscertpatterns. PowerShell certificate classes, 254 Pester tests. The repository lists 17 classes in its test table, so the live site's 17 is right and the earlier figure of 14 is dropped.
 
 ## 05 Learn it, then run it on your code
 
@@ -90,10 +90,7 @@ ACx Method, Duluth, Minnesota. Supporting repositories are public. © 2026 Joe P
 
 Whether to show stage 1 on the site before it has been tested. The text above shows it with an in-design label. The alternative is six stages and one sentence about a seventh.
 
-The class count for pscertpatterns.
 
 Whether the pre-registration statement in section 03 stays as a method rule or becomes a link to the registration once prereg-v1 is tagged.
-
-A license for the repository. None is set, so all rights are reserved until one is chosen.
 
 When to make the repository public. Until then the footer says nothing about it.

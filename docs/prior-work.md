@@ -48,9 +48,9 @@ Pre-registration was found in these fields. It was not found applied to conforma
 
 The components above are established. What ACx adds is a protocol around them: hypotheses registered before specimens run, tiered requirements with a two-reader rule for implied ones, a calibration stage that tests the harness before results are trusted, two independent routes to every result, and a mandatory statement of what was not tested. Whether these additions measurably improve results is the question the comparison in preregistration.md is built to answer.
 
-## Not yet searched
+## .NET and PowerShell literature
 
-Literature on conformance testing of .NET and PowerShell cryptography has not been searched. No claim of priority is made there.
+Searched on 30 November 2026 with two web queries, one for conformance testing of .NET cryptography and CMS SignedData verifiers, one for PowerShell certificate validation testing against RFC 5280. The searches were not exhaustive. They found no published negative-specimen conformance work for .NET or PowerShell cryptography. They found ETSI TS 119 124-4 (2016), which defines conformance testing for CAdES baseline signatures, a profile built on CMS. https://etsi.org/deliver/etsi_TS/119100_119199/11912404/01.01.01_60/ts_11912404v010101p.pdf They also found a 2010 Microsoft SDK blog post noting that SignedCms verifies a CAdES message but ignores the CAdES-specific checks. https://blogs.msdn.microsoft.com/winsdk/2010/08/06/compliance-of-net-security-libraries-about-verifying-a-cms-advanced-electronic-signatures-cades-message/ Neither covers RFC 5652 reject behavior in the .NET managed verifier. No claim of priority is made.
 
 ## Earlier work by the author
 
