@@ -1,0 +1,29 @@
+{
+  "slice": "slice1",
+  "status": "done",
+  "files": [
+    ".gitignore",
+    "DECISIONS.md",
+    "README.md",
+    "acx_harness/__init__.py",
+    "acx_harness/ledger.py",
+    "acx_harness/manifest.py",
+    "acx_harness/panel.py",
+    "acx_harness/seal.py",
+    "acx_harness/verifier.py",
+    "report.json",
+    "schemas/ledger.schema.json",
+    "schemas/manifest.schema.json",
+    "tests/__init__.py",
+    "tests/test_layout.py",
+    "tests/test_ledger.py",
+    "tests/test_manifest.py",
+    "tests/test_panel.py",
+    "tests/test_seal.py",
+    "tests/test_verifier.py"
+  ],
+  "tests_run": 77,
+  "tests_passed": 77,
+  "decisions_count": 29,
+  "stop_reason": null
+}

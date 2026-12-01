@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fault manifest",
+  "description": "A fault set and its provenance. Fault ids are unique across the array. A shared fault may not be class E.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["faults", "meta"],
+  "properties": {
+    "faults": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "class", "requirement_ids", "shared"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "class": {"enum": ["S", "C", "O", "E"]},
+          "requirement_ids": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "shared": {"type": "boolean"}
+        }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["seeder", "created", "ledger_hash"],
+      "properties": {
+        "seeder": {"type": "string", "minLength": 1},
+        "created": {"type": "string", "minLength": 1},
+        "ledger_hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    }
+  }
+}
