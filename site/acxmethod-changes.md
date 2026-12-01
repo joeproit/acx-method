@@ -1,10 +1,10 @@
 # acxmethod.com: changes
 
-Replace each section body with the text below. Section numbers and headings stay as they are unless a heading is given. The changes do five things: move all contact to one address, add the repository, show seven stages, add two short statements that were missing (how ACx differs, and pre-registration), and tighten the wording throughout.
+Replace each section body with the text below. Section numbers and headings stay as they are unless a heading is given. The changes do five things: route all contact through the site form, add the repository, show seven stages, add two short statements that were missing (how ACx differs, and pre-registration), and tighten the wording throughout.
 
 ## Global changes
 
-The contact address is jproveaux@gmail.com. Change it in the mailto link, the contact section, the form's receiving address and anywhere joe@cyguin.com appears.
+Contact goes through the form on the site only. Remove every mailto link and every published email address, including any joe@cyguin.com. The form's receiving address is set on the server and does not appear on the page.
 
 The repository is https://github.com/joeproit/acx-method. Link it in the footer and in the Evidence section once it is public. Do not link it while it is private.
 
@@ -80,7 +80,7 @@ Heading stays: Start a pilot conversation.
 
 Form fields stay: name and email (required), what do you maintain (required), specification and notes (optional). Submissions are stored to answer the enquiry and are not added to a mailing list. Please do not include secrets or sensitive code.
 
-Alternative contact: jproveaux@gmail.com.
+Do not show an alternative email address. If the form is down, the page says so and asks visitors to try again later.
 
 ## Footer
 
