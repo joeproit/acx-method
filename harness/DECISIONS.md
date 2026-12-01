@@ -43,3 +43,7 @@ Later changes.
 
 28. canonical_bytes raises SealError for TypeError as well as ValueError, so a dictionary with mixed key types reports through the same exception as NaN. JSON files cannot produce mixed keys, so the command line was never affected, but a Python caller should not have to know that a second exception type exists. The original message is kept in the text.
 29. build_panel raises TypeError rather than coercing the seed. random.Random would accept bytes, str and float, and each of those produces a different panel for what looks like the same seed, so the acceptance set is stated once instead of inherited from a library detail.
+
+Documentation.
+
+30. The specification allowed a README of three lines about the folder. This README is longer, at the owner's request, so that the folder can be read without the rest of the repository. It adds no code and changes no behavior.
