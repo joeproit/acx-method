@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Requirement ledger",
+  "description": "A JSON array of ledger entries. Entry ids are unique across the array.",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "source_doc",
+      "source_section",
+      "source_text",
+      "statement",
+      "tier",
+      "readers_agreed",
+      "falsifiable"
+    ],
+    "properties": {
+      "id": {"type": "string", "minLength": 1},
+      "source_doc": {"type": "string"},
+      "source_section": {"type": "string"},
+      "source_text": {"type": "string"},
+      "statement": {"type": "string", "minLength": 1},
+      "tier": {"enum": ["T1", "T2", "T3", "T4"]},
+      "readers_agreed": {"type": "integer", "minimum": 0},
+      "falsifiable": {"type": "boolean"}
+    }
+  }
+}
