@@ -36,4 +36,4 @@ The method is described and the comparison protocol is in draft. No results from
 
 ## Contact
 
-Joe Proveaux, Duluth, Minnesota. jproveaux@gmail.com. https://acxmethod.com
+Joe Proveaux, Duluth, Minnesota. Contact through https://acxmethod.com
