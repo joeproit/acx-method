@@ -32,4 +32,4 @@ ACx is not a fuzzer. Specimens are built from the text of the standard and are n
 
 ## Runs so far
 
-Published runs so far cover the critical header rule of RFC 7515 in eight JWT libraries, and RFC 5652 SignedData in the .NET managed CMS verifier. No other standard has been tested. Both specifications use explicit MUST language, so Stage 1 would reduce to confirming the stated requirements. Both runs were made before the method was written down in this form.
+Published runs so far cover the critical header rule of RFC 7515 in eight JWT libraries. No other standard has been tested. That specification uses explicit MUST language, so Stage 1 would reduce to confirming the stated requirements. The runs were made before the method was written down in this form.

@@ -56,7 +56,7 @@ Results are recorded in public repositories. Test counts show what was run and d
 
 jwtpatterns. Critical header handling under RFC 7515: 8 library versions, 9 variants, 72 recorded results. Result JSON was byte-identical across runs for the PyJWT harness after its dependency was pinned. This was not checked for the other seven.
 
-pscmspatterns. Seven specimens against the .NET managed CMS verifier. Two RFC 5652 requirements were not enforced by CheckSignature(): the mandatory contentType signed attribute, and the signing-certificate-v2 hash binding.
+pscmspatterns. An earlier CMS project, PSCMSPatterns, reported two findings in .NET. Both were wrong and were withdrawn December 25, 2026: https://cyguin.com/writing/what-i-got-wrong
 
 pscryptopatterns. 27 PowerShell cryptography and class reference implementations, 581 Pester tests reported.
 
